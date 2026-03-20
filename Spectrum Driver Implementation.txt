@@ -147,7 +147,7 @@ You can find all the repo's in the left panel, click the library repo, you can f
 If the version's Auto CICD Compilation is success, then you can find the Publish URL below as
 
 	dependencies {
-	        implementation 'com.github.pjdpaulsagnik:CB-TINT-SPECTRUM-DRIVER:Tag'
+	        implementation 'com.github.Management-AND-Computer-Consultants:CB-TINT-SPECTRUM-DRIVER:Tag'
 	}
  
 place the following in the your project's plugin -
